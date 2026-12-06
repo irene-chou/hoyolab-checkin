@@ -13,10 +13,6 @@ from __future__ import annotations
 import os
 
 
-def _secrets() -> dict[str, str]:
-    return dict(os.environ)
-
-
 def parse_accounts(default_games: str = "gi,hsr") -> list[tuple[str, str, list[str]]]:
     """Returns [(name, secret_suffix, games), ...]."""
     spec = os.environ.get("ACCOUNTS", "").strip() or f"main:{default_games}"
@@ -35,14 +31,13 @@ def parse_accounts(default_games: str = "gi,hsr") -> list[tuple[str, str, list[s
 
 
 def secret(key: str, suffix: str) -> str:
-    s = _secrets()
     suffix = suffix.strip().upper()
     for k in ([key] if suffix == "MAIN" else []) + [f"{key}_{suffix}"]:
-        v = s.get(k, "").strip()
+        v = os.environ.get(k, "").strip()
         if v:
             return v
     return ""
 
 
 def shared(key: str) -> str:
-    return _secrets().get(key, "").strip()
+    return os.environ.get(key, "").strip()

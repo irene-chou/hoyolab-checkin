@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""HoYoLAB daily check-in for Genshin Impact and Honkai: Star Rail.
+"""HoYoLAB daily check-in for Genshin Impact, Honkai: Star Rail, Zenless Zone Zero and Petit Planet.
 
 Env vars:
-  HOYOLAB_COOKIE   required, e.g. "ltoken_v2=...; ltuid_v2=..."
+  ACCOUNTS         repo variable listing accounts and their games (see accounts.py)
+  HOYOLAB_COOKIE*  one per account, e.g. "ltoken_v2=...; ltuid_v2=..."
   DISCORD_WEBHOOK  optional, Discord webhook URL for result notification
-  GAMES            optional, comma list of gi,hsr (default: gi,hsr)
   HOYOLAB_LANG     optional, default zh-tw
 """
 import json
@@ -34,6 +34,12 @@ GAMES = {
         "url": "https://sg-act-nap-api.hoyolab.com/event/luna/zzz/os/sign",
         "act_id": "e202406031448091",
         "signgame": "zzz",
+    },
+    "pp": {
+        "name": "星布谷地",
+        "url": "https://sg-act-public-api.hoyolab.com/event/luna/hyg/os/sign",
+        "act_id": "e202611201450041",
+        "signgame": "hyg",
     },
 }
 
