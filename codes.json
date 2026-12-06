@@ -207,6 +207,60 @@
       "seen": "2026-10-24"
     }
   },
+  "pp": {
+    "CUPTPL1204": {
+      "rewards": "Quartz ×1、碎石 ×10、碎錢 ×100",
+      "seen": "2026-12-06"
+    },
+    "EB6BZW2FK4YV": {
+      "rewards": "海螺 ×1、露芽 ×60",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204": {
+      "rewards": "奇物海螺 ×10",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204CHIITAN": {
+      "rewards": "碎錢 ×100、Quartz ×2",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204COZY": {
+      "rewards": "露芽 ×60",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204GA": {
+      "rewards": "碎錢 ×100、碎木 ×10、碎石 ×8",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204LIFESIM": {
+      "rewards": "碎錢 ×100、碎木 ×10、碎石 ×8",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204LOOPY": {
+      "rewards": "",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204MIRALA": {
+      "rewards": "碎錢 ×100、碎木 ×10",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204MUFFIN": {
+      "rewards": "碎錢 ×100、碎木 ×10",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204PLANET": {
+      "rewards": "碎錢 ×100、Broken Seashell ×10",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204SMURFS": {
+      "rewards": "碎錢 ×100、Flamewood ×10",
+      "seen": "2026-12-06"
+    },
+    "PTPL1204WINX": {
+      "rewards": "碎錢 ×100、Raw Timber ×10",
+      "seen": "2026-12-06"
+    }
+  },
   "zzz": {
     "3BRINGER1202": {
       "rewards": "菲林 ×120",
